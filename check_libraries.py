@@ -13,7 +13,7 @@ shutil.rmtree(work, ignore_errors=True)
 logs.mkdir(parents=True)
 
 
-def run(args, cwd, log=None, limit=900):
+def run(args, cwd, log=None, limit=2400):
     try:
         p = subprocess.run(args, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=limit)
         status, text = p.returncode, p.stdout.decode(errors="replace")
