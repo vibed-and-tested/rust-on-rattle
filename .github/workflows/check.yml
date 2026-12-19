@@ -1,0 +1,32 @@
+name: Check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 5 * * 1"
+permissions:
+  contents: read
+jobs:
+  libraries:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vibed-and-tested/setup-rattle@v1
+      - name: Build hiss, pinned to a commit
+        run: cargo install --locked --git https://github.com/mikamika06/hiss --rev f31ae46e721a9659d8c1d748b645a3588eab6870
+      - run: python3 check_libraries.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: library-logs
+          path: libraries/work/logs
+
+  programs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vibed-and-tested/setup-rattle@v1
+      - run: bash check_programs.sh

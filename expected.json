@@ -1,0 +1,22 @@
+{
+  "adler2 2.0.1": "proved",
+  "arrayvec 0.7.9": "does not compile",
+  "bitflags 2.13.2": "proved",
+  "byteorder 1.5.1": "compiles",
+  "cfg-if 1.0.5": "proved",
+  "either 1.19.0": "does not compile",
+  "fastrand 2.5.0": "proved",
+  "fnv 1.0.7": "proved",
+  "heck 0.5.0": "does not compile",
+  "hex 0.4.3": "proved",
+  "humantime 2.4.0": "proved",
+  "itoa 1.0.19": "does not compile",
+  "percent-encoding 2.3.2": "does not compile",
+  "scopeguard 1.2.0": "compiles",
+  "shlex 1.3.0": "does not compile",
+  "slab 0.4.12": "does not compile",
+  "smallvec 1.16.7": "does not compile",
+  "strsim 0.11.1": "proved",
+  "unicode-ident 1.0.27": "compiles",
+  "unicode-width 0.2.3": "proved"
+}

@@ -1,0 +1,28 @@
+[package]
+name = "libraries"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+# Chosen before any of them was tried: small, widely used, no dependencies of their own.
+[dependencies]
+adler2 = "2"
+arrayvec = "0.7"
+bitflags = "2"
+byteorder = "1"
+cfg-if = "1"
+either = "1"
+fastrand = "2"
+fnv = "1"
+heck = "0.5"
+hex = "0.4"
+humantime = "2"
+itoa = "1"
+percent-encoding = "2"
+scopeguard = "1"
+shlex = "1"
+slab = "0.4"
+smallvec = "1"
+strsim = "0.11"
+unicode-ident = "1"
+unicode-width = "0.2"
